@@ -72,5 +72,7 @@ results/full-count-completion-times.csv reproduce the preliminary review.
 The review script reads archived imputed samples for its historical contrast.
 The current article's authoritative statistics are comparison-summary.json.
 
-The page remains a development-only draft. No research code/notebook is made
-available through a download link, and no deployment is performed by these scripts.
+The article is now included in production builds and listed on /writing.
+Its metadata and route are shared between development and production.
+No research code/notebook is made available through a download link, and
+no deployment is performed by these scripts.

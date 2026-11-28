@@ -173,7 +173,7 @@ export default function PokemonArticlePage() {
         </details>
       </aside>
 
-      <article className="prose technical-article-body" aria-label="Draft article content">
+      <article className="prose technical-article-body" aria-label="Article content">
         <ReactMarkdown skipHtml remarkPlugins={[remarkGfm, remarkEquationNumbers]} components={{
           h2: ({ children }) => <h2 id={sections.find(([, title]) => title.toLowerCase() === String(children).toLowerCase())?.[0]}>{children}</h2>,
           h3: ({ children, node }) => <h3 id={node?.properties.id ? String(node.properties.id) : analyticalSubsections.find(({ heading }) => heading === String(children))?.id}>{children}</h3>,

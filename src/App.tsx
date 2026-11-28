@@ -15,10 +15,7 @@ import DmcStepResponsePage from './pages/projects/dmc-step-response-controller';
 import SpectralEstimationPage from './pages/projects/spectral-estimation-notebook';
 
 const HerdRoutesPage = lazy(() => import('./pages/projects/herd-routes'));
-// Draft content and its route are removed from production builds by Vite.
-const PokemonArticlePage = import.meta.env.DEV
-  ? lazy(() => import('./pages/writing/pokemon-coupon-collector'))
-  : null;
+const PokemonArticlePage = lazy(() => import('./pages/writing/pokemon-coupon-collector'));
 
 function App() {
   return (
@@ -29,7 +26,7 @@ function App() {
         <Route path="/resume" element={<ResumePage />} />
         <Route path="/contact" element={<ContactPage />} />
         <Route path="/writing" element={<WritingIndexPage />} />
-        {PokemonArticlePage && <Route path="/writing/pokemon-coupon-collector" element={<Suspense fallback={<p role="status">Loading draft…</p>}><PokemonArticlePage /></Suspense>} />}
+        <Route path="/writing/pokemon-coupon-collector" element={<Suspense fallback={<p role="status">Loading article…</p>}><PokemonArticlePage /></Suspense>} />
         <Route path="/writing/industrial-apc-as-applied-optimisation" element={<IndustrialAPCPage />} />
         <Route path="/writing/what-model-predictive-control-actually-does" element={<MPCPage />} />
         <Route path="/writing/control-theory-and-quant-finance" element={<ControlTheoryPage />} />

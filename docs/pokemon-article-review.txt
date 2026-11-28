@@ -1,7 +1,8 @@
 POKÉMON COUPON COLLECTOR ARTICLE — AUTHOR REVIEW
 
 CURRENT STATUS (28 November 2026): The article now uses the complete 30-count
-model. Earlier entries below are chronological research/review history; their
+model and is enabled in the production Writing list and router. Earlier
+entries below are chronological research/review history; their
 old estimates and pending-work statements are superseded by the final
 COMPLETE-DATA ARTICLE INTEGRATION entry at the end of this file.
 
@@ -279,3 +280,25 @@ Files changed/created for this integration
 - src/assets/writing/pokemon-coupon-collector/completion-cdf{,-mobile}.{png,svg}
 - src/assets/writing/pokemon-coupon-collector/model-comparison{,-mobile}.{png,svg}
 - docs/pokemon-article-review.txt
+
+PRODUCTION WRITING VISIBILITY FIX - 28 NOVEMBER 2026
+
+The owner reported an empty production Writing page. The Pokemon metadata,
+array entry, index preview, and router were still limited to development.
+After hiding the other published entry at the owner's request, the production
+index contained no articles. The owner now requested restoration of the
+Writing page; production inclusion supersedes the earlier draft-only setting.
+
+Pokemon metadata is now published and always present in the shared data.
+The Writing index uses one published filter in both build modes, avoiding
+development-only injection or duplicate cards. The lazy-loaded Pokemon route
+is unconditional; no other unpublished article was made visible. Loading
+and accessible page labels now refer to the article rather than a draft.
+
+npm run build passed. Tests against vite preview, serving the actual built
+files at 1440px and 390px, verified a single Pokemon entry, the requested
+hidden entry absent, click-through and direct reload of the Pokemon route,
+all four loaded figures, all 30 counts, the three permanently visible nested
+TOC links, correct key findings, no math/runtime/network errors, and no page
+overflow. This update was prepared locally; no commit, push, or deployment
+was performed by the assistant.

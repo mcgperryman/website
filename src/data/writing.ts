@@ -16,12 +16,12 @@ export const pokemonArticle: WritingItem & { description: string; href: string; 
   category: 'Probability / Computational Mathematics',
   tags: ['Probability', 'Expected Value', 'Monte Carlo', 'Coupon Collector', 'Pokémon'],
   href: '/writing/pokemon-coupon-collector',
-  published: false,
+  published: true,
   featured: false
 };
 
 const writing: WritingItem[] = [
-  ...(import.meta.env.DEV ? [pokemonArticle] : []),
+  pokemonArticle,
   {
     title: 'How can we extract meaningful information from noisy high-dimensional systems?',
     date: '2026-05-24',
