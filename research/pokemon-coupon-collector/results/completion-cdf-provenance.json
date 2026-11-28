@@ -1,0 +1,57 @@
+{
+  "model": "complete-30-card-observed-frequencies",
+  "notebook_sha256": "8f31c31ca3a59ca6da4e948174c4ac45e641d97880739db79bf6eb865b2b3d63",
+  "counts_sha256": "55792ad43f0f87b35c693466a81d72c09f0fbd1c7e310a650c426066b24e2f9f",
+  "simulation_code_sha256": "439c0a520fcb9992a84c8eb97f83c56da936d3c810aef3de65440dcc6178b301",
+  "plot_code_sha256": "21970c3011fed3b740bd13012f53aaecc2c906c6fbf47c57f5f439cadb27c569",
+  "definition_cells_zero_based": [
+    0,
+    2,
+    9
+  ],
+  "excluded_historical_definitions": [
+    "OBSERVED_CC_COUNTS",
+    "make_classic_weights"
+  ],
+  "runs_per_model": 2000,
+  "seeds": {
+    "uniform": 2026,
+    "nonuniform": 2027
+  },
+  "means": {
+    "uniform": 1194.72,
+    "nonuniform": 1300.6285
+  },
+  "baseline_matches_all_archived_observations": true,
+  "nonuniform_matches_all_preliminary_observations": true,
+  "samples_sha256": "4750ea2178c6af1474b6973b146b13f95c6e08c561d998a03c10168be19b6a3f",
+  "plot_data_sha256": {
+    "completion-ecdf.csv": "f2b36d8ce5080bc58a8bfc7d2600a03dba19bb7efb3f88f9d2b783914731ba3b",
+    "comparison-histogram.csv": "a0d7c352e834e1a023779ebd432389bf0661d3b2e2e7c24f3a88d9dc31b3a837"
+  },
+  "figure_sha256": {
+    "completion-cdf.png": "24bd9fe66a05cf63e012570508c4ca14b01f39fff7cb2aa76cc790c8a991f65f",
+    "completion-cdf.svg": "fb2b7d47b45cb1a063dc67dd6f44e412ad82c1cd719121924b4806d68367ca41",
+    "completion-cdf-mobile.png": "924d0c265b4996d8392d83ccd61b9d45c53b046c75a8536bbc7724540aa5eaec",
+    "completion-cdf-mobile.svg": "74640015510af77a45a250413cd3626ff56ecee4ee2a2122a99b3ae4efbc3fdd",
+    "model-comparison.png": "42af01bf2c06753a4c69162dc12ad8797783d04446997e83f73c97a8a159f431",
+    "model-comparison.svg": "0cfdfb4624dedd26ecf39d79670fdf26990a0d15b189611401d051283ac1655f",
+    "model-comparison-mobile.png": "520424c49832dad91825196fe1a55a99b162bf9cd53019ebc4d9edb95090ed1d",
+    "model-comparison-mobile.svg": "8e453328b19313744e2a0507e769751f5a05f517d094a05f4753d606e9186855"
+  },
+  "unchanged_baseline_figures_sha256": {
+    "baseline-histogram.png": "86b7466900ed8556b4a343c7ba98d311b4bd747e1bcbcf31c42291faefda830c",
+    "convergence-confidence.png": "e76e4366f54f07c0ba7dd27afcbf0f1af9ddcfeb16011fd17bb5d61fbde1a665",
+    "convergence-confidence-zoom.png": "d9fed128a3cb48eee8fa59a2dd2590b31b4cbda854dc1afc604cf298e3ed4789"
+  },
+  "python": "3.14.0 (tags/v3.14.0:ebf955d, Oct  7 2025, 10:15:03) [MSC v.1944 64 bit (AMD64)]",
+  "numpy": "2.5.5",
+  "matplotlib": "3.11.2",
+  "cdf": "Exact right-continuous empirical CDF: count(T <= p) / 2000; no smoothing or extrapolation",
+  "histogram": "40 common bins spanning both samples; counts / (2000 * bin width); each area is 1",
+  "presentation": {
+    "desktop_aspect_ratio": 1.6,
+    "png_dpi": 300,
+    "path_simplification": false
+  }
+}

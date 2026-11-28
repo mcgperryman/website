@@ -9,12 +9,24 @@ export type WritingItem = {
   featured?: boolean;
 };
 
+export const pokemonArticle: WritingItem & { description: string; href: string; category: string } = {
+  title: "How Many Packs to Complete Pokémon's 30th Celebration?",
+  description: 'The Coupon Collector Problem & Monte Carlo Simulation',
+  date: '2026-11-22',
+  category: 'Probability / Computational Mathematics',
+  tags: ['Probability', 'Expected Value', 'Monte Carlo', 'Coupon Collector', 'Pokémon'],
+  href: '/writing/pokemon-coupon-collector',
+  published: false,
+  featured: false
+};
+
 const writing: WritingItem[] = [
+  ...(import.meta.env.DEV ? [pokemonArticle] : []),
   {
     title: 'How can we extract meaningful information from noisy high-dimensional systems?',
     date: '2026-05-24',
     tags: ['PCA', 'Linear Algebra', 'Systems'],
-    published: true,
+    published: false,
     featured: false
   },
   {

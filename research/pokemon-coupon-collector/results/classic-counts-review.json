@@ -1,0 +1,126 @@
+{
+  "source_url": "https://www.reddit.com/r/PokemonTCG/comments/1x4jr24/i_recorded_30th_pull_rates_on_20000_pack_openings/",
+  "counts_sha256": "55792ad43f0f87b35c693466a81d72c09f0fbd1c7e310a650c426066b24e2f9f",
+  "notebook_sha256": "8f31c31ca3a59ca6da4e948174c4ac45e641d97880739db79bf6eb865b2b3d63",
+  "historical_samples_sha256": "745c4f8003775775ca00da2d8e1fa2e6e6f70b0b9d4b9703680ea10508a74e85",
+  "full_count_samples_sha256": "f22434a48348b7a4ba5df8a8094e4eb396411621f5c1650034a80abe3dca7dfb",
+  "model": {
+    "target_cards": 196,
+    "excluded": "Three RGB Mews",
+    "classic_collection_slot_probability": 0.1015,
+    "conditional_classic_weights": "Each of all 30 recorded counts divided by 1705; no imputation",
+    "card_index_order": [
+      "Pikachu",
+      "Dark Tyranitar",
+      "Uxie",
+      "Delcatty",
+      "Metagross",
+      "Misty",
+      "Sneasel",
+      "Erika's Jigglypuff",
+      "M Gardevoir",
+      "Arceus VStar",
+      "Crobat G",
+      "Mew VMax",
+      "Shining Celebi",
+      "Rayquaza",
+      "Buzzwole",
+      "Genesect",
+      "Magikarp",
+      "Greninja BREAK",
+      "Darkrai",
+      "Scizor",
+      "Palkia X",
+      "Charizard",
+      "Lugia",
+      "Cresselia",
+      "Pikachu & Zekrom",
+      "Zacian V",
+      "Gengar",
+      "N",
+      "Raikou",
+      "Solgaleo"
+    ],
+    "definition_cells_zero_based": [
+      0,
+      2,
+      9
+    ],
+    "seed": 2027,
+    "other_rarity_probabilities": "Unchanged notebook assumptions",
+    "uncertainty_note": "MC intervals condition on estimated weights; they exclude uncertainty in the input frequencies and collation assumptions."
+  },
+  "count_review": {
+    "cards": 30,
+    "hits": 1705,
+    "tracked_packs": 16760,
+    "expected_hits_per_card_under_uniformity": 56.833333333333336,
+    "chi_squared": 71.7565982404692,
+    "degrees_of_freedom": 29,
+    "asymptotic_p_value": 1.7369219987684217e-05,
+    "test_assumptions": "Independent Classic Collection hits with the same categorical distribution; uniform null fixed at 1/30 per card.",
+    "previously_imputed_cards": {
+      "Sneasel": 66,
+      "Erika's Jigglypuff": 65,
+      "M Gardevoir": 65,
+      "Arceus VStar": 64,
+      "Crobat G": 59,
+      "Mew VMax": 59,
+      "Shining Celebi": 56,
+      "Rayquaza": 54,
+      "Buzzwole": 53,
+      "Genesect": 53,
+      "Magikarp": 53,
+      "Greninja BREAK": 52,
+      "Darkrai": 51,
+      "Scizor": 51,
+      "Palkia X": 50,
+      "Lugia": 48,
+      "Cresselia": 47,
+      "Zacian V": 47,
+      "Gengar": 44
+    },
+    "previous_imputed_count_per_card": 54.578947368421055
+  },
+  "uniform_historical": {
+    "runs": 2000,
+    "mean": 1194.72,
+    "sample_standard_deviation": 359.18907276669415,
+    "median": 1137.5,
+    "p90": 1673.0,
+    "approximate_95_percent_mc_interval_for_mean": [
+      1178.9778448037637,
+      1210.4621551962364
+    ]
+  },
+  "partial_historical": {
+    "runs": 2000,
+    "mean": 1271.8085,
+    "sample_standard_deviation": 427.2485991908052,
+    "median": 1183.0,
+    "p90": 1833.3000000000004,
+    "approximate_95_percent_mc_interval_for_mean": [
+      1253.083504542789,
+      1290.5334954572113
+    ]
+  },
+  "full_counts": {
+    "runs": 2000,
+    "mean": 1300.6285,
+    "sample_standard_deviation": 439.8327010241452,
+    "median": 1220.5,
+    "p90": 1863.0,
+    "approximate_95_percent_mc_interval_for_mean": [
+      1281.3519819629403,
+      1319.9050180370598
+    ]
+  },
+  "full_vs_uniform": {
+    "mean_difference_packs": 105.9085,
+    "percent_increase": 8.864713070845042
+  },
+  "python": "3.14.0 (tags/v3.14.0:ebf955d, Oct  7 2025, 10:15:03) [MSC v.1944 64 bit (AMD64)]",
+  "numpy": "2.5.5",
+  "article_updated": false,
+  "original_notebook_modified": false
+}

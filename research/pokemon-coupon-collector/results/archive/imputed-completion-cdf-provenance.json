@@ -1,0 +1,33 @@
+{
+  "notebook_sha256": "8f31c31ca3a59ca6da4e948174c4ac45e641d97880739db79bf6eb865b2b3d63",
+  "definition_cells_zero_based": [
+    0,
+    2,
+    9
+  ],
+  "runs_per_model": 2000,
+  "seeds": {
+    "uniform": 2026,
+    "partial": 2027
+  },
+  "means": {
+    "uniform": 1194.72,
+    "partial": 1271.8085
+  },
+  "matched_saved_notebook_means": true,
+  "samples_sha256": "745c4f8003775775ca00da2d8e1fa2e6e6f70b0b9d4b9703680ea10508a74e85",
+  "figure_sha256": "00269d80c3d321ff8eef9b8b8515eec07bc98d67ba84ba351d8ee8bc4a5c1a95",
+  "python": "3.14.0 (tags/v3.14.0:ebf955d, Oct  7 2025, 10:15:03) [MSC v.1944 64 bit (AMD64)]",
+  "numpy": "2.5.5",
+  "matplotlib": "3.11.2",
+  "cdf": "count(completion_time <= packs_opened) / 2000; steps grouped at tied pack counts",
+  "svg_sha256": "bc1860a6d5281aae5fb1da14a72816f206c40d16806157bf6e876a259b2b50cc",
+  "presentation": {
+    "aspect_ratio": 1.6,
+    "png_dpi": 300,
+    "svg_text": true,
+    "path_simplification": false,
+    "source": "existing completion-times.csv; no simulation rerun"
+  },
+  "mobile_svg_sha256": "75eb7ca901d5c23bc939b704da33c05f8768bf2d36543fd6ae3d707d56839ffa"
+}

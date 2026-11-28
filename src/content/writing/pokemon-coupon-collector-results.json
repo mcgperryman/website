@@ -1,0 +1,190 @@
+{
+  "model": "complete-30-card-observed-frequencies",
+  "seeds": {
+    "uniform": 2026,
+    "nonuniform": 2027
+  },
+  "assumptions": {
+    "target_cards": 196,
+    "excluded_rgb_mews": 3,
+    "classic_collection_rarity_probability": 0.1015,
+    "within_classic_probabilities": "Each observed count / 1705; all 30 cards",
+    "independence": "Independent slots and packs, as in the original notebook",
+    "percentile_method": "NumPy linear interpolation",
+    "uncertainty": "Monte Carlo intervals condition on the estimated input frequencies"
+  },
+  "uniform": {
+    "runs": 2000,
+    "mean": 1194.72,
+    "sample_variance": 129016.78999499751,
+    "sample_standard_deviation": 359.18907276669415,
+    "median": 1137.5,
+    "p90": 1673.0,
+    "standard_error_mean": 8.031711834814466,
+    "approximate_95_percent_mc_interval_for_mean": [
+      1178.9778448037637,
+      1210.4621551962364
+    ]
+  },
+  "nonuniform": {
+    "runs": 2000,
+    "mean": 1300.6285,
+    "sample_variance": 193452.80489019508,
+    "sample_standard_deviation": 439.8327010241452,
+    "median": 1220.5,
+    "p90": 1863.0,
+    "standard_error_mean": 9.834958182173299,
+    "approximate_95_percent_mc_interval_for_mean": [
+      1281.3519819629403,
+      1319.9050180370598
+    ]
+  },
+  "comparison": {
+    "mean_difference_packs": 105.9085,
+    "standard_error_difference": 12.697826484977508,
+    "approximate_95_percent_mc_interval_for_difference": [
+      81.02076008944408,
+      130.79623991055593
+    ],
+    "percent_increase": 8.86471307084505,
+    "approximate_95_percent_mc_interval_for_percent_increase": [
+      6.70579000634119,
+      11.023636135348912
+    ],
+    "normal_statistic_difference": 8.3406794166937,
+    "difference_interval_excludes_zero": true,
+    "method": "Independent-stream normal approximation for the difference; first-order delta method for the percentage. Input frequencies are treated as fixed."
+  },
+  "count_diagnostics": {
+    "cards": 30,
+    "hits": 1705,
+    "tracked_packs": 16760,
+    "expected_count_under_uniformity": 56.833333333333336,
+    "chi_squared": 71.7565982404692,
+    "degrees_of_freedom": 29,
+    "asymptotic_p_value": 1.7369219987684217e-05,
+    "test_assumptions": "Independent hits sharing a categorical distribution; null probability 1/30 for each Classic card."
+  },
+  "classic_counts": [
+    {
+      "card": "Pikachu",
+      "count": 81
+    },
+    {
+      "card": "Dark Tyranitar",
+      "count": 77
+    },
+    {
+      "card": "Uxie",
+      "count": 77
+    },
+    {
+      "card": "Delcatty",
+      "count": 75
+    },
+    {
+      "card": "Metagross",
+      "count": 74
+    },
+    {
+      "card": "Misty",
+      "count": 68
+    },
+    {
+      "card": "Sneasel",
+      "count": 66
+    },
+    {
+      "card": "Erika's Jigglypuff",
+      "count": 65
+    },
+    {
+      "card": "M Gardevoir",
+      "count": 65
+    },
+    {
+      "card": "Arceus VStar",
+      "count": 64
+    },
+    {
+      "card": "Crobat G",
+      "count": 59
+    },
+    {
+      "card": "Mew VMax",
+      "count": 59
+    },
+    {
+      "card": "Shining Celebi",
+      "count": 56
+    },
+    {
+      "card": "Rayquaza",
+      "count": 54
+    },
+    {
+      "card": "Buzzwole",
+      "count": 53
+    },
+    {
+      "card": "Genesect",
+      "count": 53
+    },
+    {
+      "card": "Magikarp",
+      "count": 53
+    },
+    {
+      "card": "Greninja BREAK",
+      "count": 52
+    },
+    {
+      "card": "Darkrai",
+      "count": 51
+    },
+    {
+      "card": "Scizor",
+      "count": 51
+    },
+    {
+      "card": "Palkia X",
+      "count": 50
+    },
+    {
+      "card": "Charizard",
+      "count": 49
+    },
+    {
+      "card": "Lugia",
+      "count": 48
+    },
+    {
+      "card": "Cresselia",
+      "count": 47
+    },
+    {
+      "card": "Pikachu & Zekrom",
+      "count": 47
+    },
+    {
+      "card": "Zacian V",
+      "count": 47
+    },
+    {
+      "card": "Gengar",
+      "count": 44
+    },
+    {
+      "card": "N",
+      "count": 43
+    },
+    {
+      "card": "Raikou",
+      "count": 40
+    },
+    {
+      "card": "Solgaleo",
+      "count": 37
+    }
+  ]
+}

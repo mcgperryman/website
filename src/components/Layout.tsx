@@ -3,6 +3,8 @@ import { useLocation } from 'react-router-dom';
 import Header from './Header';
 import Footer from './Footer';
 import SEO from './SEO';
+import { pokemonArticle } from '../data/writing';
+import site from '../data/site';
 
 interface LayoutProps {
   children: ReactNode;
@@ -11,12 +13,18 @@ interface LayoutProps {
 export default function Layout({ children }: LayoutProps) {
   const { pathname } = useLocation();
   const pageTitle = getPageTitle(pathname);
+  const isPokemonDraft = import.meta.env.DEV && pathname === '/writing/pokemon-coupon-collector';
 
   usePhoneViewportClass();
 
   return (
     <>
-      <SEO title={pageTitle} />
+      <SEO
+        title={isPokemonDraft ? pokemonArticle.title : pageTitle}
+        description={isPokemonDraft ? 'How many packs to complete a 196-card Pokémon collection? Coupon collector theory, a six-slot probability model, and Monte Carlo sensitivity analysis.' : undefined}
+        article={isPokemonDraft ? { url: `https://mperryman.com${pokemonArticle.href}`, author: site.author } : undefined}
+        noIndex={isPokemonDraft}
+      />
       <Header />
       <main>{children}</main>
       <Footer />

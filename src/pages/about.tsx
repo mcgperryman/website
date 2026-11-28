@@ -8,18 +8,33 @@ export default function AboutPage() {
         <div className="about-intro">
           <div style={{ color: '#555555' }}>
             <p>
-              I am an engineer and researcher from Australia, interested in stochastic dynamical systems, control theory, and the problems that emerge when theory meets the underlying characteristics of a process.
+              I am an electrical engineer from Australia with a background in control systems, econometrics and applied mathematics. I am particularly interested in how mathematical models can help us understand, predict and optimise the behaviour of complex systems under uncertainty.
+            </p>
+            
+            <h1 style={{ color: '#30343B', fontSize: '26px' }}> Background </h1>
+            <p>
+              I graduated from Monash University in 2025 with a Bachelor of Engineering (Honours) and Commerce, specialising in Electrical and Computer Systems Engineering and the Mathematical Foundations of Econometrics.
             </p>
 
             <p>
-              The work you will find here is focused on applications on theory across the wide world of mathematics, control, and optimisation that I have found useful across both my studies and professional life.
-              This includes discussions on controllers, shareable notes, and writings that bridge the gap between theory and practice in optimisation-intensive domains.
+              I currently work in Advanced Process Control at Viva Energy's Geelong Refinery. Here I work with industrial control systems, model predictive control, real-time optimisation and process data. 
+              This work has given me an appreciation for the challenges involved in translating mathematical theory into practical decision-making.
+            </p>
+            
+            <h1 style={{ color: '#30343B', fontSize: '26px' }}> Research & Interests </h1>
+
+            <p>
+              My final year project explored the Herd Routes System, a framework for understanding pedestrian route formation based on ergodic control theory. The project involved reformulating the underlying mathematical model into a delay differential equation,
+              and proving the invariance propeties of the system under continuous and discretised dynamics. This paper received the Best Final Year Project Paper award in 2025.
             </p>
 
             <p>
-              From time to time, I may extend my reach to cover topics that somehow link back to the core themes of stochastics and control.
-            </p>
+              My broader interests include stochastic and optimal control, statistical inference, numerical optimisation and dynamical systems. 
+              I'm particularly interested in how these fields intersect in problems involving uncertainty, feedback, and decision-making.
+              Through this website, I document research, mathematical explorations, and engineering projects that connect theory with practical applications.
+            </p> 
 
+            <h1 style={{ color: '#30343B', fontSize: '26px' }}> Outside Work </h1>
             <p>
               In my free time, I enjoy surfing, skiing, and all sorts of outdoor activities. 
             </p>

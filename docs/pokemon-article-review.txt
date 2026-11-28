@@ -1,0 +1,281 @@
+POKÉMON COUPON COLLECTOR ARTICLE — AUTHOR REVIEW
+
+CURRENT STATUS (28 November 2026): The article now uses the complete 30-count
+model. Earlier entries below are chronological research/review history; their
+old estimates and pending-work statements are superseded by the final
+COMPLETE-DATA ARTICLE INTEGRATION entry at the end of this file.
+
+Source and scope
+The supplied draft is the primary article source. Its prose and derivation have been incorporated into src/content/writing/pokemon-coupon-collector.md. Only light editorial changes and explicitly flagged mathematical/notation repairs were made. No simulation was run, no results were invented, and no Python implementation or figures were supplied.
+
+Mathematical changes requiring author review
+1. Successive coupon waiting times: variance additivity is justified by independence of the geometric stage waiting times under independent uniform draws. It is not a general linearity property of variance. The geometric convention counts the successful trial.
+2. Collection union: the source passage incorrectly suggests successive packs must introduce new cards. The retained explanation allows duplicates; union removes repeated identities. S_0 is defined as empty.
+3. q(A) takes a subset of CARD IDENTIFIERS, not a set of missing-card EVENTS. The Gengar/Lugia example now uses identifiers G and L, with separate missing events M_G(p) and M_L(p).
+4. Source equations 7.3–7.4.1 mix missing events and draw events, use a product instead of the union probability, and label a union as an intersection. In one eligible Classic Collection slot, draws of the two identities are mutually exclusive: the draw-union probability is 2*l, while the draw-intersection probability is zero. Across packs, the missing events are not mutually exclusive. The source's final expression 1 - 2*(1-l)^p + (1-2*l)^p is retained. The public draft explicitly flags the inconsistent intermediate steps.
+5. Inclusion–exclusion: source 9.1 incorrectly applies cardinality/union notation to probabilities. The event-based expression is used instead. The final sum is over ALL subsets, including empty and full; a proper-subset-only sum would omit a term. q(empty)=1; at zero packs the avoidance probability is 1 for every subset, resolving the zero-exponent convention.
+6. Exponents consistently count packs p, rather than alternating between m and p. Replication count is consistently M. The completion-time variable is styled as calligraphic P to distinguish it from the probability operator Pr. No new probabilistic model is implied by these notation changes.
+7. The geometric variance expression is preserved without completing the missing simplification. The unfinished Pikachu variance marker ("ASD") and completion-probability discussion are replaced by labelled author placeholders. No numeric Pikachu moments were invented.
+8. Counts from the supplied avoidance denominators sum to 196. Slot-3 and slot-4 mixture weights each sum to 1. Their empirical provenance is still missing.
+9. Independent common slots permit within-pack duplicate common identities. This is an assumption of the supplied product formula, not verified actual collation. If sampling without replacement or other dependencies apply, q(A) needs revision.
+10. The source's 2^196-term warning is retained for direct subset enumeration. It does not claim that every possible grouped or alternative evaluation method necessarily requires visiting every subset.
+11. Rounded means 1,195 and 1,272 imply about 6.4435%, rather than exactly 6.45%. The requested approximate 6.45% is retained as author supplied, with a request in the draft to confirm using unrounded simulation means.
+
+Source checks and unfinished research
+- Confirm the official set naming, set composition, guaranteed slots, and whether the counts/rules represent a particular release or variant.
+- Supply the empirical datasets, exact sample sizes, rarity-rate methodology, uncertainty, and sources. The author mentions samples up to 4,000 packs; no RGB Mew rate was supplied, so none is asserted.
+- Supply the Classic Collection frequency vector before treating nonuniformity as demonstrated. Its supposed dominance as a bottleneck remains a discussion placeholder awaiting evidence.
+- Confirm all card identities have positive probability under each model and any assumptions required for finite completion-time moments.
+- Supply replication count, random generator/seed policy, stopping rules, actual implementation, benchmark values, variance estimates, tail probabilities, convergence results, and confidence intervals. None is filled in by inference.
+- The source price link was checked during implementation. PriceCharting displays changing prices and does not establish the draft's exact AUD $16 / USD $10.67 pair or observation date. The article retains that pair only inside a dated-source placeholder, not as a verified current-price assertion. No pull rates are sourced from that page.
+
+Remaining asset and content placeholders
+- Coupon intuition diagram; Pikachu completion CDF; baseline completion histogram; convergence/confidence-interval plot; uniform/nonuniform overlaid histograms.
+- Author's Python implementation. The current highlighted Python block contains ONLY insertion-marker comments and is expressly not executed research code.
+- Pikachu moment evaluation, complete classical variance calculation, validation results, empirical nonuniform model, discussion diagnostics, final conclusion, probability/pull-rate references, GitHub URL, and notebook.
+
+Editing and privacy
+Main prose, equations, tables, code fences, and figure insertion markers live in the existing article Markdown. Use fenced math for displays, inline `math:...` for inline LaTeX, and fenced python for highlighted Python. The page's h2 list supplies stable anchors; update the list if renaming a major section.
+The article remains a development-only draft linked from the local Writing index. Its route and content remain excluded from production builds. No deployment was performed. No paper, repository, figure, or download URL was fabricated.
+
+PUBLICATION-READINESS PASS
+
+Repository evidence audit
+No .ipynb notebooks, .py simulation files, recorded completion-time datasets (.csv/.json/.npz/.parquet), or research figures were found in the repository outside dependencies/build output. Consequently, no histogram, CDF curve, confidence interval, validation result, or Python implementation was fabricated or substituted for the author's work. The page cannot be considered 90% publication-ready until those computational results and source references are supplied and reviewed.
+
+Focused changes
+- Existing prose and complete analytical development are retained. Additions are limited to a short CDF explanation using the empirical-CDF equation explicitly supplied in the new brief, the newly supplied 11-observed/19-imputed Classic Collection limitation, and the distinction between simulation sampling uncertainty and input/model uncertainty.
+- The early CDF placeholder specifies the necessary data, model labels, replication count, and axes. Means alone cannot determine an empirical CDF or completion percentile. Supply individual completion times for each model, not just summary averages.
+- Collector, curious-reader, and technical-reader anchor paths, sticky desktop contents, keyboard-focusable equation scrolling, related Writing/Projects links, and future image alt-text support were added. No new probability method or simulation was introduced.
+- Article-specific title, description, Open Graph article metadata, author metadata, and local-draft noindex are applied centrally and removed on navigation. Other pages keep their existing defaults. No social-preview image was invented.
+
+Mathematical review this pass
+No substantive change was made to the existing derivations. Earlier explicitly reported corrections and the unrounded-percentage check above remain for author review. The empirical-CDF formula uses the supplied denominator M and counts recorded completion times <= p. The definition presumes actual complete simulation replications; handling censored/failed runs would require separate review if present in the real data.
+
+New empirical check
+The 11 observed Classic Collection frequencies plus 19 imputed probabilities are an author-supplied limitation, not independently checked data. Provide the 11 measured counts and denominators, imputation rule for the remaining 19, normalisation, and confirmation that all 30 probabilities are positive. The interpretation of 1,272 packs depends on those choices.
+
+Publication blockers
+1. Actual simulation records for both models and the replication counts/settings.
+2. Validated author code/notebook and real resource URLs.
+3. Pikachu/Classic Collection benchmark calculations and simulation validation results.
+4. Histogram, empirical CDF, convergence/CI, and comparison figure exports with assumptions, captions, and descriptive alt text.
+5. Empirical pull-rate sources, imputation methodology, and exact set/slot/collation facts.
+6. Confidence-interval construction, variance/tail estimates, and final mathematical/editorial review of the flagged derivation repairs and 6.45% figure.
+7. The draft is deliberately not public. Current metadata is client-rendered in this React SPA; when publication is authorised, assess prerendered/static metadata for crawler and social-preview support. Adding metadata does not by itself make a private development-only page discoverable.
+
+Checks performed
+TypeScript and production build passed. No lint command is configured. Browser checks at 1280, 390, and 320 pixel widths verified ten sections, 66 rendered math expressions, six explicit figure placeholders, working anchors and Writing navigation, no page-level overflow, no runtime errors, metadata values and cleanup after navigation, and keyboard-focusable equations. Desktop and mobile screenshots were inspected. Production assets were checked for draft identifiers/content and contain neither the draft route nor article. Existing Vite/plugin warnings remain. No deployment was performed.
+
+NOTEBOOK AND SOURCE INTEGRATION — supersedes earlier missing-notebook notes
+
+Available files
+- research/pokemon-coupon-collector/simulation.ipynb (11 cells, with saved outputs)
+- research/pokemon-coupon-collector/pokemon_nonuniform_experiment.py
+- research/pokemon-coupon-collector/pokemon_master_set_histogram.png
+
+The original three files were read, not modified. No notebook cells or simulations were executed. Python's standard library exported original image/png output bytes from notebook cells 4, 8, and 10 (zero-based), preserving the original figures, axes, units and legends. The added export_article_assets.py helper and article-assets-manifest.json record source/figure SHA-256 hashes for reproducibility. The original standalone histogram duplicates the notebook's baseline presentation, so only one baseline figure is displayed.
+
+Integrated evidence
+- Baseline histogram (cell 4), running mean with approximate pointwise 95% CI (cell 8), and overlaid model comparison (cell 10).
+- Exact collection-loop excerpt from cell 2, verified as a substring of the source; real Python syntax highlighting replaces the insertion marker.
+- Baseline: 2,000 runs, random.Random(2026), mean 1194.72, SD 359.18907276669415, saved sample variance 129016.8.
+- Partially nonuniform: 2,000 runs, random.Random(2027), mean 1271.8085, SD 427.2485991908052.
+- Approximate mean CIs, medians, and empirical 90th percentiles transcribed from cell 10. Their pointwise normal intervals concern the simulated mean, not individual completion times or all model/input uncertainty.
+- Pikachu validation: 2,000 runs, seed 2026, mean 118.84 versus analytical 119.85. Classic Collection validation: 5,000 runs, seed 123, mean 1170.42 versus analytical 1180.78. Saved outputs do not give validation standard errors, so no formal pass claim is made.
+- Percentage issue resolved: (1271.8085 - 1194.72) / 1194.72 * 100 = 6.452432369...%, supporting 6.45% after rounding.
+- Eleven observed card counts sum to 668; the remaining 1037 hits are equally allocated over 19 unknown card counts (54.578947... each). All counts normalise by 1705. The aggregate slot probability is still 0.1015, not replaced by 1705/16760.
+
+Source attribution
+The supplied standalone script attributes rarity rates to TCGplayer. Its referenced article was located, but the primary page returned only a JavaScript-required shell, so the exact decimal rate table remains unverified. The article reference is explicitly labelled as source attribution from the supplied script, not an independently checked table.
+The Keywire summary dated 13 October 2026 was inspected and matches the 16,760-pack, 1,705-hit sample and eleven counts. It attributes community tracking to @Tommy13 via @PokemonFindr. The source reports a separate broader 20,000-pack dataset; the page distinguishes it from the card-level sample. No claim of an independent audit or reproduced significance test is made. Underlying original community records remain a source-review item.
+
+Notebook cautions and remaining gaps
+- Cell 8 divides by n-1 at n=1 and records an expected RuntimeWarning, then sets the first variance to NaN. The displayed CI formula is restricted to n>=2; the original notebook is unchanged. Before a public code release, calculate the variance only from the second replication onward to avoid the warning. Very-small-n normal intervals are not reliable.
+- The standalone .py main specifies 10,000 runs with NumPy, different RNG streams, and a /mnt/data output path. It is a separate experiment; no output from it was attributed to the notebook. Its path needs adjustment for local Windows execution if run later.
+- The notebook file stores code, printed summaries and PNGs, not the in-memory completion-time arrays. An empirical CDF cannot be reconstructed from means/quantiles or histogram pixels. Save the arrays or rerun the notebook before adding the early/master-set or Pikachu CDF figures. No curve or additional data was fabricated.
+- Original coupon-intuition/Pikachu probability placeholders remain. Classical/Pikachu variance completion, independent original source review, formal validation uncertainty, and last-to-complete-rarity diagnostics remain outstanding. No bottleneck claim is inferred from an unexecuted script's capability.
+- Figures are article-only imported assets with descriptive alt text, captions and full-size image links. Neither original notebook nor full experiment script is served as a download; no repository URL was invented.
+
+Verification after integration
+Type-check/build and production exclusion checks pass; no lint script exists. Browser checks at 1440, 390 and 320 pixels verify all ten headings/anchors, sequential equation labels, three loaded figures with alt text, actual Python highlighting, no malformed math or page overflow, and no notebook/script download URLs. Code/figure source hashes were verified without executing research. The draft and its figure assets remain excluded from production. No deployment was performed.
+
+EMPIRICAL CDF ADDED — supersedes missing-completion-times notes
+
+generate_completion_cdf.py re-executed the inspected model definitions from notebook cells 0, 2 and 9, then reproduced 2,000 collections per model with random.Random seeds 2026 and 2027. The original notebook was not changed. Both reproduced means matched the saved notebook output exactly: 1194.72 and 1271.8085. The standalone NumPy simulation was not substituted for the notebook's implementation.
+
+All 4,000 completion times are saved in research/pokemon-coupon-collector/results/completion-times.csv. The reproduction environment, seeds and SHA-256 hashes of the notebook, samples and plot are recorded in results/completion-cdf-provenance.json. NumPy and Matplotlib were installed into a temporary dependency directory; no website dependency was added.
+
+The new completion-cdf.png uses right-continuous empirical step functions: the fraction of samples with completion time <= p. Ties are combined before accumulation. Each CDF is monotone, spans the full observed range and reaches 100%; no parametric curve is fitted or extrapolated from the means. Solid black and dashed grey distinguish the models, with pack-count and percentage axes. The model scope and imputation caveat appear in the caption.
+
+The plot replaces the author's insertion marker in the introduction. Existing prose, derivations and original notebook figures are preserved. It is served only through the development-only article imports, with alt text and the existing full-size image link. Build, production exclusion, sample/hash checks and 1440/390/320px browser checks passed. This is now a reproduced simulation figure rather than an original embedded notebook output. No publication or deployment was performed.
+
+FIGURE 1 — COUPON COLLECTOR INTUITION
+
+The placeholder is replaced by coupon-intuition.png, generated reproducibly with generate_coupon_intuition.py. It is an analytical illustration of 30 independent, equally likely coupon types sampled with replacement, not a new simulation or empirical result. Dot diagrams show 0, 15 and 29 collected types, with probabilities of a new type 1, 1/2 and 1/30 and expected additional waits 1, 2 and 30 draws. The lower plot evaluates 30/(30-k) at integer k=0,...,29; the joining line is a visual guide. W_k in the plot means the waiting time for the next new type after k types have been collected. Endpoint values and monotonicity are checked by the generating script. The model differs from collecting all six slots of a master-set pack; the caption makes the independent single-coupon assumptions explicit. Alt text and the full-size figure link use the existing article renderer. No original research inputs or notebook were modified.
+
+DIRECT REDDIT REFERENCE PROVIDED
+The owner supplied https://www.reddit.com/r/PokemonTCG/comments/1x4jr24/i_recorded_30th_pull_rates_on_20000_pack_openings/. The post was inspected and added to the introduction, sensitivity discussion and references as item 5. It is attributed to u/Alive_Possible_1333; the author describes recording livestream openings and reports nonuniformity evidence including a chi-squared test in the comments. The article attributes that finding without claiming to have reproduced the test. No identity relationship is assumed between this Reddit account and the names in the secondary summary.
+The 20,000-pack overall tally remains distinguished from the 16,760-pack/1,705-hit model inputs. The post explicitly warns that earlier published data, including TCGplayer, overlaps its compilation, so the references are not treated as independent samples for pooling. The existing 11-observed/19-imputed model and simulations are unchanged. Build/type-check passed; no deployment occurred.
+
+CLASSIC COLLECTION CARD IMAGES
+Added the Gengar Prime 94/102 and Lugia 149/147 scans beside the introduction's equal-probability example, with a compact centred pair on narrow screens. Images were visually checked for their 30th anniversary stamps and card identifiers. Sources: https://tcgplayer-cdn.tcgplayer.com/product/716198_in_1000x1000.jpg and https://tcgplayer-cdn.tcgplayer.com/product/714386_in_1000x1000.jpg, linked to the corresponding TCGplayer product pages in the captions. No marketplace price or pull-rate claims are drawn from these images. Card artwork remains the property of its copyright holders; no permission claim is made. The scans are article-only imports under src/assets, preserving production exclusion of this draft. Layout checks at 1440, 390 and 320px verified both images load, remain within the article, and do not cause page overflow. No unrelated prose or research results were changed; no deployment occurred.
+
+FULL 30-CARD COUNT REVIEW - 28 NOVEMBER 2026
+
+This correction supersedes earlier statements that only 11 individual counts
+were available. The owner's supplied Reddit appendix image (page 3 of 4)
+contains all 30 counts. The earlier secondary-summary review missed these
+19 measurements; equal-residual imputation was unnecessary. The original
+notebook genuinely uses 11 observed counts and 19 imputed counts, so its
+1,271.8085-pack mean remains a historical result for that imputed model,
+not a result using the complete observed-frequency vector.
+
+The full transcription is saved in:
+research/pokemon-coupon-collector/classic-collection-counts.json
+All 30 counts are positive integers and sum to 1,705 hits across 16,760
+card-level-tracked packs. All 11 previously used counts agree with this
+table. The other 19 total 1,037, but vary from 44 to 66 rather than being
+equal to the previously assigned 54.578947... each. Gengar has 44 hits;
+Lugia has 48. Pikachu has 81; Solgaleo has 37.
+
+Under a uniform conditional null, the expected count per card is 56.8333.
+Recalculation gives chi-square 71.756598 on 29 degrees of freedom, with
+asymptotic p = 0.00001736922 (about 1 in 57,573). This matches the supplied
+figure's rounded 71.8 and approximately 1-in-60k result. It is a goodness-
+of-fit tail probability under the null, not the probability that the null
+is true. Independence and a common distribution for the tracked hits are
+assumptions; the source is a community compilation, not an official rate.
+
+review_classic_counts.py reuses notebook definitions from cells 0, 2 and 9
+without modifying the notebook, historical samples, plots, or article. It
+replaces only the conditional Classic Collection vector by all 30 counts
+divided by 1,705, in source-table order, and runs 2,000 replications with
+random.Random(2027). The 196-card target, RGB exclusion, other rarity
+inputs, and 0.1015 overall Classic Collection slot probability are retained.
+The observed aggregate 1705/16760 rate is not substituted for that input.
+
+Full-count run: mean 1300.6285 packs; sample SD 439.832701; median 1220.5;
+empirical 90th percentile 1863; approximate 95% MC interval for the mean
+1281.351982 to 1319.905018 packs. The unchanged historical uniform mean
+is 1194.72. The difference in these sample means is 105.9085 packs, or
+8.864713%. These are Monte Carlo estimates conditional on estimated
+frequencies, not exact completion probabilities or a precise population
+effect. The intervals exclude uncertainty in input frequencies/collation.
+
+The 2,000 full-count completion times and reproducibility metadata are in:
+research/pokemon-coupon-collector/results/full-count-completion-times.csv
+research/pokemon-coupon-collector/results/classic-counts-review.json
+Input/output SHA-256 hashes, source URL, card order, seed, environment,
+count checks, and summaries of all three scenarios are recorded there.
+
+Pending article changes identified by this review: the 11-card table and
+imputation explanation, key findings, introduction result bullets, CDF,
+comparison histogram, sensitivity summaries/caption, conclusion guidance,
+input-uncertainty wording, and source attribution need consistent updates
+if adopting the complete-data model. No article content or served figure
+was changed during this review; no deployment was performed.
+
+COMPLETE-DATA ARTICLE INTEGRATION - 28 NOVEMBER 2026
+
+The owner's follow-up implementation brief is complete. The primary article
+experiment uses all 30 recorded counts / 1705; no weight is imputed. The
+overall Classic rarity probability remains 0.1015, with the original other
+slot distributions, independent slot/pack draws, and 196-card target.
+
+pokemon_nonuniform_experiment.py now supplies the current model/statistics
+module. It reuses selected original notebook definitions but excludes the
+historical OBSERVED_CC_COUNTS and make_classic_weights definitions.
+generate_completion_cdf.py ran 2000 complete collections per model using
+Python Random seeds 2026/2027. All 2000 baseline observations exactly match
+the archived reproduction; all 2000 nonuniform observations exactly match
+the preliminary complete-count review. The original notebook is unchanged.
+
+Recalculated uniform / nonuniform summaries:
+Mean: 1194.72 / 1300.6285 packs.
+Unbiased sample variance: 129016.789995 / 193452.804890 packs squared.
+Sample SD: 359.189073 / 439.832701 packs.
+Median: 1137.5 / 1220.5 packs.
+Linear-interpolated empirical p90: 1673 / 1863 packs.
+Approximate 95% MC intervals for means:
+1178.977845-1210.462155 / 1281.351982-1319.905018 packs.
+Difference: 105.9085 packs; SE 12.697826; approximate 95% MC interval
+81.020760-130.796240, which excludes zero under the fixed model inputs.
+Percentage increase: 8.864713%; delta-method 95% MC interval
+6.705790%-11.023636%. These intervals do not capture uncertainty in the
+empirical input frequencies or model assumptions. No percentile confidence
+interval is claimed. Chi-square is 71.756598 on 29 df; p about 0.00001736922.
+
+completion-times.csv contains both current samples; comparison-summary.json
+contains all recomputed summaries. completion-ecdf.csv and
+comparison-histogram.csv record the precise ECDF knots and shared-bin counts
+and densities used for the figures. Source/code/sample/figure hashes,
+environment, card order and methods are recorded with the research files.
+The old samples, provenance, NumPy script and comparison image are retained
+under results/archive, clearly identified as historical in README.txt.
+
+Regenerated completion and comparison figures, including desktop/mobile
+300-DPI PNGs and SVGs. CDFs are exact right-continuous empirical steps;
+comparison histograms use identical 40-bin edges and each integrate to one.
+Their captions distinguish empirical density histograms from exact PDFs of
+the discrete completion time. The baseline histogram and both convergence
+image files are byte-for-byte unchanged. The notebook exporter now restores
+only original baseline figures, preventing accidental comparison regression.
+
+Article updates cover introduction bullets, key findings, the full 30-card
+table, model explanation, test interpretation, results tables, differences
+and uncertainty, figure captions/alt text, discussion, conclusion, and source
+attribution. Counts are shown in two compact tables on desktop, stacked on
+mobile; the count rows and key findings use the generated results JSON.
+The public-facing article no longer includes the former estimates or partial
+model terminology. References identify the full Reddit appendix directly;
+Keywire is secondary coverage rather than the complete dataset's source.
+
+All content from the Classical Coupon Collector section through the end of
+Analytical Derivation is unchanged, verified by SHA256
+f403989961bc300b6d64a23edf02b843cd25e9367886e2e0c919e4dbfc9e4b46.
+The 61 display equations, headings/IDs, nested TOC, and article typography
+are preserved. No unrelated website pages were changed for this integration.
+
+Verification: stdlib validate_article_results.py independently recalculates
+moments, quantiles and intervals, checks every ECDF value and histogram bin,
+source/output hashes, article numbers, and preserved derivation/images.
+Saved-results regeneration and safe notebook export both passed validation.
+npm run build (tsc and Vite) passed with the existing Vite plugin deprecation
+warnings. There is no lint script. Browser checks at 1440, 390 and 320 pixels
+confirmed correct statistics, all 30 counts totalling 1705, four loaded
+figures, responsive sources, no page overflow, no duplicate IDs or math/runtime
+errors, 736px desktop article / 220px sidebar, nested tracking in both scroll
+directions, and mobile TOC navigation. Screenshots were visually inspected.
+Production output excludes the article and draft figure assets. No deployment.
+
+Remaining source/content review items: exact TCGplayer-attributed rarity-rate
+decimals still lack independently inspected primary-source verification;
+the community frequencies are estimates, not known manufacturing rates.
+The existing bottleneck-discussion and probability-reference placeholders
+remain unfinished. No new bottleneck claim or reference was invented.
+The existing derivation also emits KaTeX strict-mode warnings about standalone
+display-mode line breaks. There are no KaTeX error nodes; those source
+equations were preserved as requested rather than edited during this update.
+
+Files changed/created for this integration
+- src/content/writing/pokemon-coupon-collector.md
+- src/content/writing/pokemon-coupon-collector-results.json (generated)
+- src/pages/writing/pokemon-coupon-collector.tsx
+- src/styles/technical-article.css (compact counts only)
+- research/pokemon-coupon-collector/pokemon_nonuniform_experiment.py
+- research/pokemon-coupon-collector/generate_completion_cdf.py
+- research/pokemon-coupon-collector/review_classic_counts.py (archive paths)
+- research/pokemon-coupon-collector/export_article_assets.py
+- research/pokemon-coupon-collector/validate_article_results.py
+- research/pokemon-coupon-collector/README.txt
+- research/pokemon-coupon-collector/article-assets-manifest.json
+- research/pokemon-coupon-collector/results/completion-times.csv
+- research/pokemon-coupon-collector/results/completion-cdf-provenance.json
+- research/pokemon-coupon-collector/results/comparison-summary.json
+- research/pokemon-coupon-collector/results/completion-ecdf.csv
+- research/pokemon-coupon-collector/results/comparison-histogram.csv
+- research/pokemon-coupon-collector/results/archive/ (four historical copies)
+- src/assets/writing/pokemon-coupon-collector/completion-cdf{,-mobile}.{png,svg}
+- src/assets/writing/pokemon-coupon-collector/model-comparison{,-mobile}.{png,svg}
+- docs/pokemon-article-review.txt

@@ -9,9 +9,27 @@ export type ProjectItem = {
   previewImage?: string;
   published?: boolean;
   featured?: boolean;
+  institution?: string;
+  authors?: string;
+  recognition?: string;
+};
+
+export const herdRoutes: ProjectItem = {
+  title: 'Advancing the Herd Routes System Through Explorations in Ergodic Control Theory',
+  description: 'An investigation into the mathematical stability and behavioural assumptions underlying Herd Routes, a feedback-control framework for improving pedestrian safety. We extended the original formulation to incorporate delayed feedback, investigated stability and convergence through numerical simulations, and developed empirical models of pedestrian willingness to accept incentivised detours.',
+  year: '2025',
+  status: 'Research',
+  institution: 'Monash University',
+  authors: 'Matthew Perryman and Georgia Katsaros',
+  recognition: 'Best Final Year Project Paper 2025',
+  tags: ['Ergodic Control', 'Delay Differential Equations', 'Stochastic Systems', 'Logistic Regression'],
+  href: '/projects/herd-routes',
+  published: true,
+  featured: true
 };
 
 const projects: ProjectItem[] = [
+  herdRoutes,
   {
     title: 'MPC from Scratch',
     description: 'A self-contained controller built with plain numerical routines and domain-specific constraints.',
